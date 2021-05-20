@@ -1,1 +1,1 @@
-Welcome to the FlipCard wiki!
+분산시스템 레퍼런스 조사
