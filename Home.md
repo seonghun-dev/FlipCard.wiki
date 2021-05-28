@@ -1,5 +1,7 @@
-# 분산 시스템 TEAM PROJECT
+# KU FLIP CARD
 ![](https://github.com/seonghun-dev/seonghun-dev.github.io/blob/main/images/FlipCard.png?raw=true)
+
+
 **애플리케이션 최소 기능**
 
 1) 여러 개의 클라이언트가 서버로 로그인 및 로그아웃 기능
